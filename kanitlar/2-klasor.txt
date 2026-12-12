@@ -1,0 +1,2 @@
+drwxrwxr-x 2 ozgen kulup 4096 Dec 12 23:06 /srv/kulup
+kulup:x:1001:ozgen
